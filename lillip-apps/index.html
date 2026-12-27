@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Redirecting…</title>
+<meta http-equiv="refresh" content="0; url=https://lillip-apps.com/">
+<link rel="canonical" href="https://lillip-apps.com/">
+<script>
+(function () {
+  var prefix = "/lillip-apps";
+  var path = location.pathname;
+  var rest = path.indexOf(prefix) === 0 ? path.slice(prefix.length) : "/";
+  if (rest === "") rest = "/";
+  location.replace("https://lillip-apps.com" + rest + location.search + location.hash);
+})();
+</script>
+</head>
+<body>
+<p><a href="https://lillip-apps.com/">https://lillip-apps.com/</a> へ移動します。</p>
+</body>
+</html>
